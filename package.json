@@ -5,12 +5,13 @@
   "type": "module",
   "scripts": {
     "dev": "astro dev",
-    "predev": "node scripts/build-materials.mjs",
+    "predev": "node scripts/build-materials.mjs && node scripts/build-og.mjs",
     "build": "astro build",
-    "prebuild": "node scripts/build-materials.mjs",
+    "prebuild": "node scripts/build-materials.mjs && node scripts/build-og.mjs",
     "preview": "astro preview",
     "astro": "astro",
-    "materials": "node scripts/build-materials.mjs"
+    "materials": "node scripts/build-materials.mjs",
+    "og": "node scripts/build-og.mjs"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.6.0",

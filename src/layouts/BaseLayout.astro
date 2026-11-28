@@ -1,6 +1,6 @@
 ---
 import "../styles/base.css";
-import { LANGS, SITE, TG, cityBrandName } from "../lib/site.js";
+import { LANGS, SITE, TG, OG_DEFAULT, cityBrandName } from "../lib/site.js";
 
 const {
   lang,
@@ -13,10 +13,14 @@ const {
   accent = null,
   verify = false,
   noindex = false,
-  image = null,
+  image = OG_DEFAULT,
+  imageAlt = null,
 } = Astro.props;
 
-const ogImage = image ? new URL(image, SITE).toString() : null;
+// Social previews need a raster JPEG/PNG — AVIF covers are converted by
+// scripts/build-og.mjs. Every page falls back to the branded default card.
+const ogImage = new URL(image, SITE).toString();
+const ogImageAlt = imageAlt || title;
 
 const favicon =
   "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2306070d'/%3E%3Ccircle cx='16' cy='16' r='6.5' fill='%23ffb347'/%3E%3C/svg%3E";
@@ -35,6 +39,8 @@ const archiveHref = city ? `${base}/archive/` : `/${lang}/${DEFAULT_CITY}/archiv
 const aboutHref = `/${lang}/about/`;
 const submitHref = city ? `${base}/new-lecture/` : `/${lang}/${DEFAULT_CITY}/new-lecture/`;
 const locale = lang === "ru" ? "ru-RU" : lang === "sr" ? "sr-Latn-RS" : "en-US";
+// Open Graph locale format: language_TERRITORY.
+const OG_LOCALE = { ru: "ru_RU", en: "en_US", sr: "sr_Latn_RS" };
 const m = ui.materials;
 const dir = city ? `dir="auto"` : "";
 ---
@@ -51,16 +57,24 @@ const dir = city ? `dir="auto"` : "";
     {verify && <meta name="google-site-verification" content="pf5xCPJNGuaX6KXcMd13fm-gsItBwLHK9rma9XsoFcU" />}
 
     <meta property="og:type" content={page === "lecture" ? "article" : "website"} />
+    <meta property="og:site_name" content={ui.brand.name} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={`${SITE}${canonical}`} />
-    {ogImage && (
-      <>
-        <meta property="og:image" content={ogImage} />
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:image" content={ogImage} />
-      </>
-    )}
+    <meta property="og:locale" content={OG_LOCALE[lang]} />
+    {LANGS.filter((l) => l !== lang).map((l) => (
+      <meta property="og:locale:alternate" content={OG_LOCALE[l]} />
+    ))}
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={ogImageAlt} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImage} />
+    <meta name="twitter:image:alt" content={ogImageAlt} />
 
     {noindex ? (
       <meta name="robots" content="noindex, follow" />

@@ -45,6 +45,16 @@ export function imageSrc(city, slug, file) {
   return `/lectures/${city}/${slug}/images/${file}`;
 }
 
+/**
+ * Social preview (Open Graph) image. Messengers don't support AVIF, so
+ * build-og.mjs renders a JPEG card per lecture from its cover.
+ */
+export const OG_DEFAULT = "/og/default.jpg";
+
+export function ogImageSrc(city, slug) {
+  return `/og/${city}/${slug}.jpg`;
+}
+
 export function materialsRepo(city, slug) {
   return `https://github.com/tritonJS826/openLectures/tree/main/public/lectures/${city}/${slug}`;
 }

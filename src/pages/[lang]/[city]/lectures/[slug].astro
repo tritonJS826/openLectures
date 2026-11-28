@@ -1,7 +1,7 @@
 ---
 import BaseLayout from "../../../../layouts/BaseLayout.astro";
 import uiData from "../../../../i18n/ui.json";
-import { LANGS, imageSrc, cityBrandName } from "../../../../lib/site.js";
+import { LANGS, imageSrc, ogImageSrc, cityBrandName } from "../../../../lib/site.js";
 import { loadCities, loadLectures } from "../../../../lib/content.js";
 import "../../../../styles/lecture.css";
 
@@ -42,7 +42,8 @@ const canonical = `/${lang}/${city.data.slug}/lectures/${d.slug}/`;
   description={description}
   canonical={canonical}
   accent={accent}
-  image={cover}
+  image={ogImageSrc(city.data.slug, d.slug)}
+  imageAlt={L.lecture.imageAlt}
 >
   <div class="container">
     <a class="back-link" href={backHref}>{L.lecture.back}</a>

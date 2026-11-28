@@ -16,6 +16,7 @@ npm run dev        # локальная разработка → http://localhos
 npm run build      # сборка в dist/ (перед этим собирает data/materials.json)
 npm run preview    # посмотреть собранный сайт
 npm run materials  # только пересобрать списки файлов для окна «Материалы»
+npm run og         # только пересобрать превью для соцсетей (JPEG 1200×630)
 ```
 
 Открывать `dist/index.html` через `file://` нельзя — используйте `npm run dev`
@@ -41,12 +42,14 @@ npm run materials  # только пересобрать списки файло
 │   └── styles/               # base.css + стили страниц
 ├── public/
 │   ├── robots.txt
+│   ├── og/                   # превью для соцсетей (генерируется, в .gitignore)
 │   └── lectures/<city>/<slug>/
 │       ├── images/           # только AVIF (+ mp4 для видео)
 │       ├── materials/        # слайды, PDF, архивы (необязательно)
 │       └── data/materials.json   # генерируется скриптом
 └── scripts/
     ├── build-materials.mjs
+    ├── build-og.mjs
     └── preview-headers.sh
 ```
 
@@ -199,6 +202,26 @@ npm run materials
   каждом языке.
 - В `public/lectures/*/images/` не должно быть jpg/png — только итоговые `.avif`
   (и `.mp4` для видео с постером `.avif`).
+
+## Превью для соцсетей (Open Graph)
+
+Мессенджеры (Telegram, WhatsApp…) и соцсети **не умеют AVIF**, поэтому обложку
+нельзя отдавать напрямую в `og:image` — превью не появится. Для ссылок собираются
+обычные JPEG-карточки 1200×630:
+
+- `public/og/<city>/<slug>.jpg` — по одной на лекцию (из её обложки);
+- `public/og/default.jpg` — брендовая карточка для страниц без обложки
+  (главная, город, архив, «О нас», форма).
+
+Карточки генерирует `scripts/build-og.mjs` (через `sharp`, который идёт с Astro).
+Скрипт идемпотентный и запускается автоматически перед `dev` и `build`; отдельно —
+`npm run og`. Папка `public/og/` в `.gitignore` — коммитить её не нужно, всё
+пересобирается на билде. Если добавили лекцию, ничего дополнительно делать не надо.
+
+`BaseLayout.astro` сам подставляет `og:*`/`twitter:*` (тип, site_name, locale,
+размеры и alt картинки). Страница лекции передаёт `image={ogImageSrc(...)}` и
+`imageAlt`; остальные страницы молча получают `default.jpg`. В `<head>` должен быть
+именно `.jpg` — на `.avif` превью не отрисуется.
 
 ## Стили и скрипты
 

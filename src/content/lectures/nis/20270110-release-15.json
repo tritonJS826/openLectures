@@ -10,14 +10,14 @@
   "translations": {
     "ru": {
       "meta": {
-        "title": "Релиз 15.0: инструкция по эксплуатации детского мозга · Нишский Лекторий",
-        "description": "Виктория Туманова, учитель, педагог-психолог и методист: как настроить самую сложную биологическую систему и не упустить возможности каждого возраста. 10 января 2027, 18:00, кафе «Звуки сердца», Niš."
+        "title": "Релиз 15.0. История обновлений с рождения до подросткового возраста · Нишский Лекторий",
+        "description": "Виктория Туманова, учитель, педагог-психолог и методист: руководство для родителей по настройке самой сложной биологической системы. 10 января 2027, 18:00, кафе «Звуки сердца», Niš."
       },
       "lecture": {
         "back": "← Все лекции",
         "status": "Предстоящая лекция",
-        "title": "Релиз 15.0: инструкция по эксплуатации детского мозга",
-        "summary": "Современный, гибкий биокомпьютер — или печатная машинка? Разбираемся, как настраивать самую сложную биологическую систему и не упустить возможности каждого возраста. Учитель, педагог-психолог и методист Виктория Туманова — о правилах эксплуатации детского мозга. Спойлер: кнопки RESET нет.",
+        "title": "Релиз 15.0. История обновлений с рождения до подросткового возраста",
+        "summary": "Руководство для родителей по настройке самой сложной биологической системы. Современный, функциональный, гибкий биокомпьютер — или случайно получившаяся печатная машинка? Вы узнаете правила эксплуатации детского мозга. Спойлер: кнопки RESET нет.",
         "whenLabel": "Когда",
         "when": "10 января 2027, воскресенье, 18:00",
         "placeLabel": "Где",
@@ -48,14 +48,14 @@
     },
     "en": {
       "meta": {
-        "title": "Release 15.0: a user manual for the child's brain · Niš Lectorium",
-        "description": "Viktoria Tumanova, teacher, educational psychologist and methodologist: how to set up the most complex biological system and not miss the opportunities of every age. January 10, 2027, 18:00, Zvuci srca café, Niš."
+        "title": "Release 15.0. The changelog from birth to adolescence · Niš Lectorium",
+        "description": "Viktoria Tumanova, teacher, educational psychologist and methodologist: a guide for parents on setting up the most complex biological system. January 10, 2027, 18:00, Zvuci srca café, Niš."
       },
       "lecture": {
         "back": "← All lectures",
         "status": "Upcoming talk",
-        "title": "Release 15.0: a user manual for the child's brain",
-        "summary": "A modern, flexible biocomputer — or a typewriter? We look at how to set up the most complex biological system and not miss the opportunities of every age. Viktoria Tumanova, teacher, educational psychologist and methodologist, explains the operating rules for the child's brain. Spoiler: there is no RESET button.",
+        "title": "Release 15.0. The changelog from birth to adolescence",
+        "summary": "A guide for parents on setting up the most complex biological system. A modern, functional, flexible biocomputer — or a typewriter by accident? You will learn the operating rules for the child's brain. Spoiler: there is no RESET button.",
         "whenLabel": "When",
         "when": "January 10, 2027, Sunday, 18:00",
         "placeLabel": "Where",
@@ -86,14 +86,14 @@
     },
     "sr": {
       "meta": {
-        "title": "Verzija 15.0: uputstvo za upotrebu dečjeg mozga · Niški Lektorij",
-        "description": "Viktorija Tumanova, učiteljica, pedagoški psiholog i metodolog: kako podesiti najsloženiji biološki sistem i ne propustiti mogućnosti svakog uzrasta. 10. januar 2027, 18:00, kafić „Zvuci srca“, Niš."
+        "title": "Verzija 15.0. Istorija ažuriranja od rođenja do adolescentnog doba · Niški Lektorij",
+        "description": "Viktorija Tumanova, učiteljica, pedagoški psiholog i metodolog: uputstvo za roditelje za podešavanje najsloženijeg biološkog sistema. 10. januar 2027, 18:00, kafić „Zvuci srca“, Niš."
       },
       "lecture": {
         "back": "← Sva predavanja",
         "status": "Predstojeće predavanje",
-        "title": "Verzija 15.0: uputstvo za upotrebu dečjeg mozga",
-        "summary": "Savremen, fleksibilan biokompjuter — ili pisaća mašina? Razmatramo kako podesiti najsloženiji biološki sistem i ne propustiti mogućnosti svakog uzrasta. Učiteljica, pedagoški psiholog i metodolog Viktorija Tumanova — o pravilima upotrebe dečjeg mozga. Spojler: dugmeta RESET nema.",
+        "title": "Verzija 15.0. Istorija ažuriranja od rođenja do adolescentnog doba",
+        "summary": "Uputstvo za roditelje za podešavanje najsloženijeg biološkog sistema. Savremen, funkcionalan, fleksibilan biokompjuter — ili slučajno napravljena pisaća mašina? Naučićete pravila upotrebe dečjeg mozga. Spojler: dugmeta RESET nema.",
         "whenLabel": "Kada",
         "when": "10. januar 2027, nedelja, 18:00",
         "placeLabel": "Gde",

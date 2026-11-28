@@ -118,7 +118,10 @@ const dir = city ? `dir="auto"` : "";
           <span class="nav-toggle__bars" aria-hidden="true"><i></i><i></i><i></i></span>
         </button>
         <nav class="nav" id="site-nav" aria-label="Main">
-          <a href={scheduleHref} aria-current={page === "home" ? "page" : undefined}>
+          <a href={`/${lang}/`} aria-current={page === "home" && !city ? "page" : undefined}>
+            {ui.nav.home}
+          </a>
+          <a href={scheduleHref} aria-current={page === "home" && city ? "page" : undefined}>
             {ui.nav.schedule}
           </a>
           <a href={archiveHref} aria-current={page === "archive" ? "page" : undefined}>

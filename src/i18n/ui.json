@@ -3,6 +3,7 @@
     "a11y": { "skip": "К содержанию", "menu": "Меню" },
     "brand": { "sub": "Project", "name": "Open Lectures" },
     "nav": {
+      "home": "Главная",
       "schedule": "Афиша",
       "archive": "Архив",
       "about": "О нас",
@@ -56,6 +57,7 @@
     "a11y": { "skip": "Skip to content", "menu": "Menu" },
     "brand": { "sub": "Project", "name": "Open Lectures" },
     "nav": {
+      "home": "Home",
       "schedule": "Schedule",
       "archive": "Archive",
       "about": "About us",
@@ -109,6 +111,7 @@
     "a11y": { "skip": "Na sadržaj", "menu": "Meni" },
     "brand": { "sub": "Project", "name": "Open Lectures" },
     "nav": {
+      "home": "Početna",
       "schedule": "Program",
       "archive": "Arhiva",
       "about": "O nama",

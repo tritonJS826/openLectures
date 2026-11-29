@@ -3,6 +3,11 @@ export const DEFAULT_LANG = "ru";
 export const SITE = "https://openlectures.netlify.app";
 export const TG = "https://t.me/NisLrktor";
 
+// Google Analytics 4 measurement ID (gtag.js), loaded in BaseLayout.
+export const GA_ID = "G-530MP49MQS";
+// Google Search Console ownership token, rendered only on the default language.
+export const SITE_VERIFICATION = "pf5xCPJNGuaX6KXcMd13fm-gsItBwLHK9rma9XsoFcU";
+
 const LOCALES = { ru: "ru-RU", en: "en-US", sr: "sr-Latn-RS" };
 
 export function t(data, lang) {

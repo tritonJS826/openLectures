@@ -17,6 +17,7 @@ npm run build      # сборка в dist/ (перед этим собирает
 npm run preview    # посмотреть собранный сайт
 npm run materials  # только пересобрать списки файлов для окна «Материалы»
 npm run og         # только пересобрать превью для соцсетей (JPEG 1200×630)
+npm run icons      # только пересобрать иконки приложения (PWA)
 ```
 
 Открывать `dist/index.html` через `file://` нельзя — используйте `npm run dev`
@@ -42,6 +43,13 @@ npm run og         # только пересобрать превью для с�
 │   └── styles/               # base.css + стили страниц
 ├── public/
 │   ├── robots.txt
+│   ├── icon.svg              # исходная марка (совпадает с favicon)
+│   ├── icon-192.png          # иконки приложения (генерируются, коммитятся)
+│   ├── icon-512.png
+│   ├── icon-maskable-512.png
+│   ├── icon-180.png          # apple-touch-icon
+│   ├── site.webmanifest      # манифест PWA
+│   ├── sw.js                 # минимальный service worker (без кэша)
 │   ├── og/                   # превью для соцсетей (генерируется, в .gitignore)
 │   └── lectures/<city>/<slug>/
 │       ├── images/           # только AVIF (+ mp4 для видео)
@@ -50,6 +58,7 @@ npm run og         # только пересобрать превью для с�
 └── scripts/
     ├── build-materials.mjs
     ├── build-og.mjs
+    ├── build-icons.mjs
     └── preview-headers.sh
 ```
 
@@ -223,6 +232,30 @@ npm run materials
 `imageAlt`; остальные страницы молча получают `default.jpg`. В `<head>` должен быть
 именно `.jpg` — на `.avif` превью не отрисуется.
 
+## Установка как приложение (PWA)
+
+Сайт можно установить как приложение: на главной, в блоке кнопок героя, есть
+кнопка «Установить приложение». Она скрыта в разметке и появляется только когда
+браузер готов к установке.
+
+- `public/site.webmanifest` — манифест (`display: standalone`, `start_url: /ru/`,
+  `theme_color: #06070d`). Подключается в `BaseLayout.astro`.
+- Иконки — `public/icon-192.png`, `icon-512.png`, `icon-maskable-512.png` и
+  `icon-180.png` (apple-touch-icon); исходная марка — `public/icon.svg`. Их
+  собирает `scripts/build-icons.mjs` (через `sharp`) из той же марки, что и
+  favicon в `BaseLayout.astro`; запускается перед `dev`/`build`, отдельно —
+  `npm run icons`. PNG-файлы коммитятся.
+- `public/sw.js` — намеренно минимальный service worker без кэша (только чтобы
+  Chrome считал сайт устанавливаемым). Регистрируется из `src/scripts/install.js`
+  только в продакшене (`import.meta.env.PROD`).
+- `src/scripts/install.js` — показывает кнопку по `beforeinstallprompt` и прячет
+  после установки; на iOS Safari (где такого события нет) показывает подсказку
+  «Поделиться → На экран „Домой“». Тексты — ключ `install` в `src/i18n/ui.json`.
+
+Чтобы проверить установку, нужен HTTPS или `localhost`: используйте
+`npm run preview` (prod-режим), а не `npm run dev` (в dev сервис-воркер не
+регистрируется).
+
 ## Стили и скрипты
 
 - `src/styles/base.css` — общая база (шапка, футер, карточки, диалог материалов).
@@ -231,8 +264,9 @@ npm run materials
   файлах.
 - Акцент страницы лекции — `<body data-lecture="<slug без даты>">` и правила
   `body[data-lecture="…"]` в `lecture.css`.
-- `src/scripts/stars.js`, `ui.js` и `about.js` — ванильный JS: звёздное небо,
-  мобильное меню, reveal, наклон обложки, диалог материалов, копирование почты.
+- `src/scripts/stars.js`, `ui.js`, `about.js` и `install.js` — ванильный JS:
+  звёздное небо, мобильное меню, reveal, наклон обложки, диалог материалов,
+  копирование почты, регистрация service worker и кнопка установки приложения.
   Сохраняйте `prefers-reduced-motion`, skip-link и фокусные стили.
 
 ## SEO и индексация
@@ -268,7 +302,9 @@ npm run build
 - будущие события только в афише, прошедшие — только в архиве;
 - у прошедшей лекции две ссылки: страница и материалы; окно материалов скачивает файлы;
 - форму «Предложить лекцию» (Netlify Forms) на странице города и в «О нас»;
-- мобильное меню, переключатель языка, 404 и редирект `/` → `/ru/`.
+- мобильное меню, переключатель языка, 404 и редирект `/` → `/ru/`;
+- кнопку «Установить приложение» на главной (в Chrome — браузерный диалог
+  установки, на iOS Safari — подсказка), если сайт открыт по `localhost`/HTTPS.
 
 Полный список HTML-страниц для сверки с sitemap:
 

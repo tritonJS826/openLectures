@@ -67,6 +67,11 @@ gtag('config', '${GA_ID}');
     <meta name="description" content={description} />
     <meta name="theme-color" content="#06070d" />
     <link rel="icon" href={favicon} />
+    <link rel="apple-touch-icon" href="/icon-180.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content={ui.brand.name} />
     {verify && <meta name="google-site-verification" content={SITE_VERIFICATION} />}
 
     <meta property="og:type" content={page === "lecture" ? "article" : "website"} />
@@ -221,6 +226,7 @@ gtag('config', '${GA_ID}');
     <script>
       import "../scripts/stars.js";
       import "../scripts/ui.js";
+      import "../scripts/install.js";
     </script>
   </body>
 </html>

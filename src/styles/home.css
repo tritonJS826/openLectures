@@ -20,6 +20,28 @@
   margin-top: 32px;
 }
 
+/* "Install app" button — revealed by scripts/install.js once the browser
+   offers installation (or on iOS, where it shows Add-to-Home-Screen help). */
+.install { position: relative; }
+.install__icon { width: 18px; height: 18px; flex: none; }
+.install__hint {
+  position: absolute;
+  bottom: calc(100% + 10px);
+  left: 0;
+  z-index: 10;
+  width: max-content;
+  max-width: min(280px, 82vw);
+  padding: 12px 14px;
+  border: 1px solid var(--line-strong);
+  border-radius: 12px;
+  background: var(--panel-2);
+  color: var(--ink-dim);
+  font-size: 0.9rem;
+  line-height: 1.45;
+  box-shadow: 0 22px 40px -20px rgba(0, 0, 0, 0.85);
+}
+.install__hint p { margin: 0; }
+
 /* Orbital decorative art */
 .hero__art { display: flex; justify-content: center; min-width: 0; overflow: hidden; }
 .orbit {

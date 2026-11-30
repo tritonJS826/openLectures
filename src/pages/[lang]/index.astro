@@ -41,6 +41,39 @@ const submitHref = `/${lang}/nis/new-lecture/`;
         <a class="btn btn--ghost" href="#cities">
           <span>{ui.umbrella.citiesTitle}</span>
         </a>
+        <div class="install" data-install hidden>
+          <button
+            class="btn btn--ghost install__btn"
+            type="button"
+            data-install-btn
+            aria-expanded="false"
+            aria-controls="install-hint"
+          >
+            <svg
+              class="install__icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M12 3v11m0 0 4-4m-4 4-4-4"></path>
+              <path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"></path>
+            </svg>
+            <span>{ui.install.button}</span>
+          </button>
+          <div
+            class="install__hint"
+            id="install-hint"
+            role="dialog"
+            aria-label={ui.install.button}
+            hidden
+          >
+            <p>{ui.install.iosHint}</p>
+          </div>
+        </div>
       </div>
     </div>
     <Orbit />

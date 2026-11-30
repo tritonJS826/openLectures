@@ -93,3 +93,15 @@
   for = "/lectures/*"
   [headers.values]
     Cache-Control = "public, max-age=604800"
+
+# PWA assets: icons and the manifest rarely change; the service worker must be
+# revalidated so updates roll out promptly.
+[[headers]]
+  for = "/icon-*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+[[headers]]
+  for = "/sw.js"
+  [headers.values]
+    Cache-Control = "no-cache"

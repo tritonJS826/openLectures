@@ -53,6 +53,7 @@
     },
     "install": {
       "button": "Установить приложение",
+      "hint": "Откройте меню браузера и выберите «Установить приложение» или «Добавить на главный экран». Если пункта нет, браузер не поддерживает установку веб-приложений.",
       "iosHint": "Нажмите «Поделиться» в Safari, затем «На экран „Домой“»."
     }
   },
@@ -111,6 +112,7 @@
     },
     "install": {
       "button": "Install app",
+      "hint": "Open your browser menu and choose “Install app” or “Add to Home Screen”. If it's not there, your browser doesn't support installing web apps.",
       "iosHint": "Tap Share in Safari, then “Add to Home Screen”."
     }
   },
@@ -169,6 +171,7 @@
     },
     "install": {
       "button": "Instaliraj aplikaciju",
+      "hint": "Otvori meni pregledača i izaberi „Instaliraj aplikaciju“ ili „Dodaj na početni ekran“. Ako toga nema, pregledač ne podržava instalaciju veb-aplikacija.",
       "iosHint": "Dodirni „Podeli“ u Safariju, zatim „Na početni ekran“."
     }
   }

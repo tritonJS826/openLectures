@@ -41,18 +41,12 @@ const submitHref = `/${lang}/nis/new-lecture/`;
         <a class="btn btn--ghost" href="#cities">
           <span>{ui.umbrella.citiesTitle}</span>
         </a>
-        <div
-          class="install"
-          data-install
-          data-hint={ui.install.hint}
-          data-hint-ios={ui.install.iosHint}
-        >
+        <div class="install" data-install>
           <button
             class="btn btn--ghost install__btn"
             type="button"
             data-install-btn
-            aria-expanded="false"
-            aria-controls="install-hint"
+            aria-haspopup="dialog"
           >
             <svg
               class="install__icon"
@@ -69,20 +63,44 @@ const submitHref = `/${lang}/nis/new-lecture/`;
             </svg>
             <span>{ui.install.button}</span>
           </button>
-          <div
-            class="install__hint"
-            id="install-hint"
-            role="dialog"
-            aria-label={ui.install.button}
-            hidden
-          >
-            <p data-install-hint-text>{ui.install.hint}</p>
-          </div>
         </div>
       </div>
     </div>
     <Orbit />
   </section>
+
+  <dialog
+    class="install-dialog"
+    id="install-dialog"
+    aria-labelledby="install-dialog-title"
+    data-hint={ui.install.hint}
+    data-hint-ios={ui.install.iosHint}
+  >
+    <div class="install-dialog__panel">
+      <div class="install-dialog__head">
+        <div>
+          <span class="eyebrow">{ui.install.eyebrow}</span>
+          <h2 class="h2 install-dialog__title" id="install-dialog-title">
+            {ui.install.dialogTitle}
+          </h2>
+        </div>
+        <button
+          class="install-dialog__close"
+          type="button"
+          data-install-dialog-close
+          aria-label={ui.install.close}
+        >
+          ×
+        </button>
+      </div>
+      <p class="install-dialog__text" data-install-hint-text>{ui.install.hint}</p>
+      <div class="install-dialog__foot">
+        <button class="btn btn--primary" type="button" data-install-dialog-close>
+          <span>{ui.install.close}</span>
+        </button>
+      </div>
+    </div>
+  </dialog>
 
   <section class="container section" id="cities">
     <div class="section-title">

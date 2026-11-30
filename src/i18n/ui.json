@@ -1,6 +1,6 @@
 {
   "ru": {
-    "a11y": { "skip": "К содержанию", "menu": "Меню" },
+    "a11y": { "menu": "Меню" },
     "brand": { "sub": "Project", "name": "Open Lectures" },
     "nav": {
       "home": "Главная",
@@ -53,13 +53,16 @@
     },
     "install": {
       "button": "Установить приложение",
+      "eyebrow": "Установка",
+      "dialogTitle": "Как установить приложение",
       "hint": "Откройте меню браузера и выберите «Установить приложение» или «Добавить на главный экран». Если пункта нет, браузер не поддерживает установку веб-приложений.",
-      "iosHint": "Нажмите «Поделиться» в Safari, затем «На экран „Домой“»."
+      "iosHint": "Нажмите «Поделиться» в Safari, затем «На экран „Домой“».",
+      "close": "Понятно"
     }
   },
 
   "en": {
-    "a11y": { "skip": "Skip to content", "menu": "Menu" },
+    "a11y": { "menu": "Menu" },
     "brand": { "sub": "Project", "name": "Open Lectures" },
     "nav": {
       "home": "Home",
@@ -112,13 +115,16 @@
     },
     "install": {
       "button": "Install app",
+      "eyebrow": "Install",
+      "dialogTitle": "How to install the app",
       "hint": "Open your browser menu and choose “Install app” or “Add to Home Screen”. If it's not there, your browser doesn't support installing web apps.",
-      "iosHint": "Tap Share in Safari, then “Add to Home Screen”."
+      "iosHint": "Tap Share in Safari, then “Add to Home Screen”.",
+      "close": "Got it"
     }
   },
 
   "sr": {
-    "a11y": { "skip": "Na sadržaj", "menu": "Meni" },
+    "a11y": { "menu": "Meni" },
     "brand": { "sub": "Project", "name": "Open Lectures" },
     "nav": {
       "home": "Početna",
@@ -171,8 +177,11 @@
     },
     "install": {
       "button": "Instaliraj aplikaciju",
+      "eyebrow": "Instalacija",
+      "dialogTitle": "Kako instalirati aplikaciju",
       "hint": "Otvori meni pregledača i izaberi „Instaliraj aplikaciju“ ili „Dodaj na početni ekran“. Ako toga nema, pregledač ne podržava instalaciju veb-aplikacija.",
-      "iosHint": "Dodirni „Podeli“ u Safariju, zatim „Na početni ekran“."
+      "iosHint": "Dodirni „Podeli“ u Safariju, zatim „Na početni ekran“.",
+      "close": "Razumem"
     }
   }
 }

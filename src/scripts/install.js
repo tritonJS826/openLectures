@@ -3,8 +3,8 @@
    The button is always visible on the home page so visitors can install the
    app. A page can't open the native install dialog by itself, so on click we
    try Plan A first — the deferred beforeinstallprompt event (Chromium) — and
-   fall back to Plan B: step-by-step Add-to-Home-Screen instructions. The
-   button hides itself only when the site is already running as an app. */
+   fall back to Plan B: a modal dialog with Add-to-Home-Screen instructions.
+   The button hides itself only when the site is already running as an app. */
 (function () {
   "use strict";
 
@@ -18,10 +18,10 @@
 
   var root = document.querySelector("[data-install]");
   var btn = root && root.querySelector("[data-install-btn]");
-  if (!root || !btn) return;
+  var dialog = document.getElementById("install-dialog");
+  if (!root || !btn || !dialog) return;
 
-  var hint = root.querySelector("[data-install-hint]");
-  var hintText = root.querySelector("[data-install-hint-text]");
+  var dialogText = dialog.querySelector("[data-install-hint-text]");
 
   // Already running as an installed app — nothing to install.
   var installed =
@@ -47,26 +47,19 @@
 
   window.addEventListener("appinstalled", function () {
     deferred = null;
-    closeHint();
+    if (dialog.open) dialog.close();
     root.hidden = true;
   });
 
-  function closeHint() {
-    if (!hint) return;
-    hint.hidden = true;
-    btn.setAttribute("aria-expanded", "false");
-  }
-
-  function openHint() {
-    if (!hint) return;
-    if (hintText) {
+  function openDialog() {
+    if (dialogText) {
       var text = isIos
-        ? root.getAttribute("data-hint-ios")
-        : root.getAttribute("data-hint");
-      if (text) hintText.textContent = text;
+        ? dialog.getAttribute("data-hint-ios")
+        : dialog.getAttribute("data-hint");
+      if (text) dialogText.textContent = text;
     }
-    hint.hidden = false;
-    btn.setAttribute("aria-expanded", "true");
+    if (typeof dialog.showModal === "function") dialog.showModal();
+    else dialog.setAttribute("open", "");
   }
 
   btn.addEventListener("click", function () {
@@ -82,21 +75,18 @@
       }
       return;
     }
-    // Plan B — no native prompt available: show the instructions.
-    if (hint && hint.hidden) openHint();
-    else closeHint();
+    // Plan B — no native prompt available: open the instructions dialog.
+    openDialog();
   });
 
-  document.addEventListener("keydown", function (event) {
-    if (event.key === "Escape" && hint && !hint.hidden) {
-      closeHint();
-      btn.focus();
-    }
+  dialog.querySelectorAll("[data-install-dialog-close]").forEach(function (el) {
+    el.addEventListener("click", function () {
+      dialog.close();
+    });
   });
 
-  document.addEventListener("click", function (event) {
-    if (!hint || hint.hidden) return;
-    if (root.contains(event.target)) return;
-    closeHint();
+  // Clicking the backdrop (the dialog element itself, not the panel) closes it.
+  dialog.addEventListener("click", function (event) {
+    if (event.target === dialog) dialog.close();
   });
 })();

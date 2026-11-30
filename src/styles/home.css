@@ -20,38 +20,72 @@
   margin-top: 32px;
 }
 
-/* "Install app" button — revealed by scripts/install.js once the browser
-   offers installation (or on iOS, where it shows Add-to-Home-Screen help). */
+/* "Install app" button + instructions dialog (scripts/install.js). */
 .install { position: relative; }
 .install__icon { width: 18px; height: 18px; flex: none; }
-.install__hint {
-  position: absolute;
-  bottom: calc(100% + 10px);
-  left: 0;
-  z-index: 10;
-  width: max-content;
-  max-width: min(280px, 82vw);
-  padding: 12px 14px;
+
+.install-dialog {
+  width: min(560px, calc(100% - 32px));
+  margin: auto;
+  padding: 0;
   border: 1px solid var(--line-strong);
-  border-radius: 12px;
-  background: var(--panel-2);
-  color: var(--ink-dim);
-  font-size: 0.9rem;
-  line-height: 1.45;
-  box-shadow: 0 22px 40px -20px rgba(0, 0, 0, 0.85);
+  border-radius: calc(var(--radius) + 6px);
+  background: var(--bg-soft);
+  color: var(--ink);
+  box-shadow: 0 40px 120px -40px rgba(0, 0, 0, 0.95);
+  overflow: hidden;
 }
-.install__hint p { margin: 0; }
-.install__hint::after {
-  content: "";
-  position: absolute;
-  top: 100%;
-  left: 22px;
-  width: 12px;
-  height: 12px;
-  transform: translateY(-50%) rotate(45deg);
+.install-dialog::backdrop {
+  background: rgba(3, 4, 9, 0.74);
+  -webkit-backdrop-filter: blur(3px);
+  backdrop-filter: blur(3px);
+}
+.install-dialog__panel {
+  padding: 26px 28px 24px;
+}
+.install-dialog__head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+.install-dialog__title {
+  margin: 10px 0 0;
+  font-size: clamp(1.35rem, 3vw, 1.8rem);
+}
+.install-dialog__close {
+  flex: none;
+  width: 38px;
+  height: 38px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--panel);
+  color: var(--ink-dim);
+  font-size: 1.25rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: color 0.2s var(--ease), background 0.2s var(--ease), border-color 0.2s var(--ease);
+}
+.install-dialog__close:hover {
+  color: var(--ink);
+  border-color: var(--accent);
   background: var(--panel-2);
-  border-right: 1px solid var(--line-strong);
-  border-bottom: 1px solid var(--line-strong);
+}
+.install-dialog__text {
+  margin: 22px 0 0;
+  color: var(--ink);
+  font-size: 1.05rem;
+  line-height: 1.6;
+  max-width: 46ch;
+}
+.install-dialog__foot {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 26px;
+}
+
+@media (max-width: 520px) {
+  .install-dialog__panel { padding: 20px 18px 18px; }
 }
 
 /* Orbital decorative art */

@@ -98,19 +98,6 @@ button { font: inherit; color: inherit; }
 .page-head .display { margin: 18px 0 20px; }
 .page-head .lead { max-width: 60ch; }
 
-.skip-link {
-  position: absolute;
-  left: -9999px;
-  top: 0;
-  z-index: 100;
-  background: var(--accent);
-  color: var(--accent-ink);
-  padding: 10px 16px;
-  border-radius: 0 0 10px 0;
-  font-weight: 600;
-}
-.skip-link:focus { left: 0; }
-
 /* Header / nav ----------------------------------------------------------- */
 .site-header {
   position: sticky;

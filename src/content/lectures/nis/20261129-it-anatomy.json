@@ -51,7 +51,11 @@
           "ИТ-жаргон: что на самом деле значат «задеплоить», «пошерить», «отфакапить» и «выкатить на прод»",
           "Минное поле: скрытые сложности, комплаенс-риски и архитектурные капканы на пути к запуску",
           "Agile, Scrum и Tech Law: подходы и юридические щиты международных компаний в 2026 году"
-        ]
+        ],
+        "materialsLabel": "Материалы",
+        "materialsText": "Видеозапись лекции и обложка — в окне материалов. Файлы также лежат в репозитории проекта на GitHub.",
+        "materialsButton": "Смотреть материалы",
+        "materialsUrl": "https://github.com/tritonJS826/openLectures/tree/main/public/lectures/nis/20261129-it-anatomy"
       }
     },
     "en": {
@@ -86,7 +90,11 @@
           "IT jargon: what “to deploy”, “to share”, “to fuck up” and “to roll out to prod” actually mean",
           "The minefield: hidden complexities, compliance risks and architectural traps on the way to launch",
           "Agile, Scrum and Tech Law: the approaches and legal shields used by international companies in 2026"
-        ]
+        ],
+        "materialsLabel": "Materials",
+        "materialsText": "The lecture recording and cover are in the materials window. The files also live in the project repository on GitHub.",
+        "materialsButton": "View the materials",
+        "materialsUrl": "https://github.com/tritonJS826/openLectures/tree/main/public/lectures/nis/20261129-it-anatomy"
       }
     },
     "sr": {
@@ -121,7 +129,11 @@
           "IT žargon: šta zaista znače „deployovati“, „šerovati“, „odfakapiti“ i „izbaciti na prod“",
           "Minsko polje: skrivene komplikacije, compliance rizici i arhitekturne zamke na putu do lansiranja",
           "Agile, Scrum i Tech Law: pristupi i pravni štitovi međunarodnih kompanija u 2026. godini"
-        ]
+        ],
+        "materialsLabel": "Materijali",
+        "materialsText": "Snimak predavanja i naslovnica nalaze se u prozoru materijala. Fajlovi se takođe nalaze u repozitorijumu projekta na GitHubu.",
+        "materialsButton": "Pogledaj materijale",
+        "materialsUrl": "https://github.com/tritonJS826/openLectures/tree/main/public/lectures/nis/20261129-it-anatomy"
       }
     }
   }

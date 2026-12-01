@@ -7,6 +7,17 @@
   "time": "18:00",
   "image": "cover.avif",
   "media": [],
+  "links": [
+    {
+      "url": "https://youtu.be/T9hjpDI-U04",
+      "kind": "video",
+      "label": {
+        "ru": "Видеозапись лекции",
+        "en": "Lecture recording",
+        "sr": "Snimak predavanja"
+      }
+    }
+  ],
   "translations": {
     "ru": {
       "meta": {

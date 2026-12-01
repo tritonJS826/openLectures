@@ -2,6 +2,17 @@
   "slug": "20261129-it-anatomy",
   "city": "nis",
   "repoUrl": "https://github.com/tritonJS826/openLectures/tree/main/public/lectures/nis/20261129-it-anatomy",
+  "links": [
+    {
+      "url": "https://youtu.be/T9hjpDI-U04",
+      "kind": "video",
+      "label": {
+        "ru": "Видеозапись лекции",
+        "en": "Lecture recording",
+        "sr": "Snimak predavanja"
+      }
+    }
+  ],
   "groups": [
     {
       "id": "images",

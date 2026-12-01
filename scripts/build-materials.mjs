@@ -11,12 +11,13 @@
    Astro runs it automatically before `astro build` via `npm run build`.
    The script is idempotent and creates no new URL routes.
    ========================================================================== */
-import { readdir, stat, writeFile, mkdir } from "node:fs/promises";
+import { readdir, stat, writeFile, mkdir, readFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const LECTURES = path.join(ROOT, "public", "lectures");
+const CONTENT = path.join(ROOT, "src", "content", "lectures");
 const REPO = "https://github.com/tritonJS826/openLectures";
 
 const FOLDERS = [
@@ -63,6 +64,17 @@ async function listFiles(dir) {
   return files.sort((a, b) => a.name.localeCompare(b.name));
 }
 
+async function readLinks(city, slug) {
+  try {
+    const raw = await readFile(path.join(CONTENT, city, `${slug}.json`), "utf8");
+    const data = JSON.parse(raw);
+    return Array.isArray(data.links) ? data.links : [];
+  } catch (err) {
+    if (err.code === "ENOENT") return [];
+    throw err;
+  }
+}
+
 async function buildLecture(city, slug) {
   const groups = [];
   for (const { id, dir } of FOLDERS) {
@@ -83,6 +95,7 @@ async function buildLecture(city, slug) {
     slug,
     city,
     repoUrl: `${REPO}/tree/main/public/lectures/${city}/${slug}`,
+    links: await readLinks(city, slug),
     groups,
   };
 }

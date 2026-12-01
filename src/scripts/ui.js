@@ -138,9 +138,39 @@
     body.innerHTML = "";
     body.removeAttribute("aria-busy");
     var groups = (manifest && manifest.groups) || [];
-    if (!groups.length) {
+    var links = (manifest && manifest.links) || [];
+    if (!groups.length && !links.length) {
       body.appendChild(el("p", "materials-dialog__status", attr("data-txt-empty")));
       return;
+    }
+    if (links.length) {
+      var linkSection = el("section", "materials-dialog__group");
+      linkSection.appendChild(
+        el("h3", "materials-dialog__group-title", attr("data-lbl-links")),
+      );
+      var linkList = el("ul", "materials-dialog__list");
+      var lang = attr("data-lang") || "ru";
+      links.forEach(function (item) {
+        var linkItem = el("li", "materials-dialog__item");
+        var link = el("a", "materials-dialog__file");
+        link.href = item.url;
+        link.target = "_blank";
+        link.rel = "noopener";
+        link.title = attr("data-txt-open");
+        var linkIcon = el("span", "materials-dialog__file-icon", ICONS[item.kind] || ICONS.other);
+        linkIcon.setAttribute("aria-hidden", "true");
+        link.appendChild(linkIcon);
+        var label = (item.label && (item.label[lang] || item.label.ru)) || item.url;
+        link.appendChild(el("span", "materials-dialog__file-name", label));
+        link.appendChild(el("span", "materials-dialog__file-size", ""));
+        var open = el("span", "materials-dialog__file-dl", "↗");
+        open.setAttribute("aria-hidden", "true");
+        link.appendChild(open);
+        linkItem.appendChild(link);
+        linkList.appendChild(linkItem);
+      });
+      linkSection.appendChild(linkList);
+      body.appendChild(linkSection);
     }
     groups.forEach(function (group) {
       var section = el("section", "materials-dialog__group");

@@ -86,6 +86,13 @@ const lectureMedia = z.object({
   altKey: z.string(),
 });
 
+// External links shown in the “Materials” dialog (e.g. a video recording).
+const lectureLink = z.object({
+  url: z.string(),
+  kind: z.enum(["image", "video", "doc", "other"]).default("other"),
+  label: loc,
+});
+
 const lectures = defineCollection({
   loader: glob({ pattern: "**/*.json", base: "./src/content/lectures" }),
   schema: z.object({
@@ -97,6 +104,7 @@ const lectures = defineCollection({
     time: z.string(),
     image: z.string(),
     media: z.array(lectureMedia).default([]),
+    links: z.array(lectureLink).default([]),
     translations: z.object({
       ru: lectureText,
       en: lectureText,

@@ -1,0 +1,129 @@
+{
+  "slug": "20261220-serbian-culture",
+  "city": "nis",
+  "type": "lecture",
+  "status": "upcoming",
+  "date": "2026-12-20",
+  "time": "18:00",
+  "image": "cover.avif",
+  "media": [],
+  "translations": {
+    "ru": {
+      "meta": {
+        "title": "Сербская культура, традиции и обычаи: от древних корней до современности · Нишский Лекторий",
+        "description": "Лекция о сербской культуре и традициях: древние цивилизации, византийское наследие, гостеприимство, слава, Рождество и Пасха — и то, как традиции живут и меняются сегодня. 20 декабря 2026, 18:00, кафе «Звуки сердца», Niš."
+      },
+      "lecture": {
+        "back": "← Все лекции",
+        "status": "Предстоящая лекция",
+        "title": "Сербская культура, традиции и обычаи: от древних корней до современности",
+        "summary": "Сербская культура веками складывалась на перекрёстке балканских путей, соединяя славянские корни, византийское наследие и европейские влияния. Милица Тодорович Илич расскажет, как гостеприимство, слава, Рождество и Пасха сохраняли идентичность народа — и как традиции живут и меняются сегодня.",
+        "whenLabel": "Когда",
+        "when": "20 декабря 2026, воскресенье, 18:00",
+        "placeLabel": "Где",
+        "place": "кафе «Звуки сердца», Branka Krsmanovića 17, Niš",
+        "speakerLabel": "Лектор",
+        "speaker": "Милица Тодорович Илич",
+        "imageAlt": "Фреска «Белый ангел» из монастыря Милешева (Сербия, около 1230 года): ангел в белых одеждах с большими крыльями сидит на камне и указывает рукой на пустую гробницу; тёплый охристый фон и золотой нимб",
+        "aboutLabel": "О лекции",
+        "about": [
+          "Сербия, расположенная на перекрёстке главных балканских путей, получила в наследство исключительное культурное богатство. Здесь сохранились следы народов, живших на этих землях 40 000 лет назад, внушительное римское наследие и средневековая материальная и духовная культура — от культур Лепенски-Вира, Старчево и Винчи до монастырей Неманичей и фресок под защитой ЮНЕСКО.",
+          "Средневековье стало временем стремительного расцвета: при Стефане Немане и его наследниках культура формировалась под сильным влиянием Византии, но связи с католическим Западом не прерывались. «Мирославово Евангелие» XII века, написанное золотом на белом пергаменте, включено в реестр ЮНЕСКО «Память мира»; в XIV веке здесь появилась первая в Европе женская профессиональная школа, а произведения монахини Евфимии считаются жемчужинами средневековой литературы.",
+          "Основу сербской культуры составляет живое этническое наследие. Гость здесь считается святыней: его встречают хлебом и солью, ракией, кофе и щедрым столом, а выражение «Гость в дом — Бог в дом» отражает древнее убеждение, что в путнике может скрываться божество или предок. Открытые двери, взаимопомощь и радость общения — те ценности, которые приезжий замечает первыми.",
+          "Сердце нематериального наследия — крсна слава, Рождество и Пасха, в которых православные обряды соединились с древними славянскими верованиями. Слава, внесённая в список ЮНЕСКО, собирает семью и гостей вокруг славского калача, жита и свечи; на Рождество зажигают бадняк и разламывают чесницу, а на Пасху хранят первое красное яйцо — чуваркучу. В южной Сербии славу называют «службой», а рядом с ней бывают «преслава» и общая сельская «заветина».",
+          "Современность, глобализация и западная поп-культура заметно изменили формы традиции: праздники коммерциализировались, торжества переехали из дома в рестораны, а поздравления — в мессенджеры. Но эмоциональное ядро — семья, солидарность и память о корнях — остаётся опорой идентичности. Милица Тодорович Илич — психолог с академическим интересом к поведению человека, традиционным ценностям и богословской психологии; она исследует, как языческие обряды и раннее христианство сплетались в живую культуру."
+        ],
+        "learnLabel": "О чём поговорим",
+        "learn": [
+          "Исторические корни и культурное наследие: от древних цивилизаций и римских следов до византийского искусства и средневековых монастырей",
+          "Искусство сербского гостеприимства: почему гость — святыня, что означают хлеб и соль и какие неписаные правила действуют за столом",
+          "Крсна слава: происхождение, обряды и четыре главных символа уникального праздника из списка ЮНЕСКО",
+          "Рождество и Пасха: как православные обряды переплелись с древними славянскими верованиями — от бадняка и чесницы до чуваркучи",
+          "Региональные обычаи южной Сербии: служба, преслава, заветина и литии",
+          "Традиция в современном мире: как глобализация, урбанизация и цифровизация меняют праздники и ценности"
+        ],
+        "ctaLabel": "Приходите",
+        "ctaText": "Вход свободный, по желанию — донаты Рассказчику. Нас традиционно принимает инклюзивное кафе «Звуки сердца», где работают молодые люди с особенностями развития: кофе или чай можно заказать за добровольное пожертвование.",
+        "ctaButton": "Напомнить в Telegram"
+      }
+    },
+    "en": {
+      "meta": {
+        "title": "Serbian Culture, Tradition and Customs: From Ancient Roots to the Modern Era · Niš Lectorium",
+        "description": "A talk on Serbian culture and tradition: ancient civilisations, Byzantine heritage, hospitality, Slava, Christmas and Easter — and how tradition lives and changes today. December 20, 2026, 18:00, Zvuci srca café, Niš."
+      },
+      "lecture": {
+        "back": "← All lectures",
+        "status": "Upcoming talk",
+        "title": "Serbian Culture, Tradition and Customs: From Ancient Roots to the Modern Era",
+        "summary": "Serbian culture has been shaped for centuries at the crossroads of Balkan routes, blending Slavic roots, Byzantine heritage and European influences. Milica Todorović Ilić explores how hospitality, Slava, Christmas and Easter guarded the people's identity — and how tradition lives and changes today.",
+        "whenLabel": "When",
+        "when": "December 20, 2026, Sunday, 18:00",
+        "placeLabel": "Where",
+        "place": "Zvuci srca café, Branka Krsmanovića 17, Niš",
+        "speakerLabel": "Speaker",
+        "speaker": "Milica Todorović Ilić",
+        "imageAlt": "The White Angel fresco from Mileševa Monastery, Serbia (c. 1230): an angel in white robes with large wings sits on a stone and points toward the empty tomb, against a warm ochre background with a golden halo",
+        "aboutLabel": "About the talk",
+        "about": [
+          "Sitting at the crossroads of the main Balkan routes, Serbia inherited an exceptional cultural wealth. Its territory holds traces of peoples who lived here 40,000 years ago, an imposing Roman legacy and medieval material and spiritual culture — from the Lepenski Vir, Starčevo and Vinča cultures to the Nemanjić monasteries and frescoes protected by UNESCO.",
+          "The Middle Ages brought a rapid flowering: under Stefan Nemanja and his successors, culture developed largely under Byzantine influence, yet ties with the Catholic West were never severed. The 12th-century Miroslav Gospel, written in gold on white parchment, is included in UNESCO's Memory of the World register; in the 14th century this land had the first professional school for women in Europe, while the works of the nun Jefimija are counted among the jewels of medieval literature.",
+          "At the heart of Serbian culture lies a living ethnic heritage. A guest is considered sacred: welcomed with bread and salt, rakija, coffee and an abundant table. The saying “A guest in the house, God in the house” reflects an ancient belief that a traveller may conceal a deity or an ancestor. Open doors, mutual support and the joy of company are the values visitors notice first.",
+          "The core of the intangible heritage is krsna slava, Christmas and Easter, in which Orthodox rites merge with ancient Slavic beliefs. Slava, inscribed on the UNESCO list, gathers family and guests around the slavski kolač, wheat and candle; at Christmas the badnjak is lit and the česnica broken, while at Easter the first red egg — čuvarkuća — is kept for the year. In southern Serbia the family slava is called služba, accompanied by a smaller preslava and the village-wide zavetina.",
+          "Modernity, globalisation and Western pop culture have visibly changed the forms of tradition: holidays have become commercialised, celebrations have moved from home to restaurants, and greetings into messengers. Yet the emotional core — family, solidarity and the memory of roots — remains the foundation of identity. Milica Todorović Ilić is a psychology graduate with an academic interest in human behaviour, traditional values and theological psychology; she explores how pagan rites and early Christianity wove together into a living culture."
+        ],
+        "learnLabel": "What we'll talk about",
+        "learn": [
+          "Historical roots and cultural heritage: from prehistoric civilisations and Roman traces to Byzantine art and medieval monasteries",
+          "The art of Serbian hospitality: why a guest is sacred, what bread and salt mean, and the unspoken rules of the table",
+          "Krsna Slava: the origins, rituals and four core symbols of Serbia's unique UNESCO-listed celebration",
+          "Christmas and Easter: how Orthodox rites blend with ancient Slavic beliefs, from the badnjak and česnica to the protective čuvarkuća egg",
+          "Regional customs of southern Serbia: služba, preslava, zavetina and litije",
+          "Tradition in the modern world: how globalisation, urbanisation and digitalisation are reshaping holidays and values"
+        ],
+        "ctaLabel": "Come along",
+        "ctaText": "Free entry, with donations for the Storyteller if you wish. We are hosted, as always, by the inclusive Zvuci srca café, where young people with developmental disabilities work: coffee or tea comes for a voluntary donation.",
+        "ctaButton": "Remind me on Telegram"
+      }
+    },
+    "sr": {
+      "meta": {
+        "title": "Srpska kultura, tradicija i običaji: od drevnih korena do savremenog doba · Niški Lektorij",
+        "description": "Predavanje o srpskoj kulturi i tradiciji: drevne civilizacije, vizantijsko nasleđe, gostoprimstvo, slava, Božić i Uskrs — i kako tradicija danas živi i menja se. 20. decembar 2026, 18:00, kafić „Zvuci srca“, Niš."
+      },
+      "lecture": {
+        "back": "← Sva predavanja",
+        "status": "Predstojeće predavanje",
+        "title": "Srpska kultura, tradicija i običaji: od drevnih korena do savremenog doba",
+        "summary": "Srpska kultura se vekovima oblikovala na raskrsnici balkanskih puteva, spajajući slovenske korene, vizantijsko nasleđe i evropske uticaje. Milica Todorović Ilić govori o tome kako su gostoprimstvo, slava, Božić i Uskrs čuvali identitet naroda — i kako tradicija danas živi i menja se.",
+        "whenLabel": "Kada",
+        "when": "20. decembar 2026, nedelja, 18:00",
+        "placeLabel": "Gde",
+        "place": "kafić „Zvuci srca“, Branka Krsmanovića 17, Niš",
+        "speakerLabel": "Predavač",
+        "speaker": "Milica Todorović Ilić",
+        "imageAlt": "Freska „Beli anđeo“ iz manastira Mileševa (Srbija, oko 1230): anđeo u beloj odeći sa velikim krilima sedi na kamenu i rukom pokazuje na prazan grob, na toploj okernoj pozadini sa zlatnim oreolom",
+        "aboutLabel": "O predavanju",
+        "about": [
+          "Smeštena na raskrsnici glavnih balkanskih puteva, Srbija je u nasleđe dobila izuzetno kulturno bogatstvo. Na njenoj teritoriji nalaze se tragovi naroda koji su ovde živeli pre 40.000 godina, impozantno rimsko nasleđe i srednjovekovno materijalno i duhovno blago — od kulture Lepenskog Vira, Starčevačke i Vinčanske kulture do manastira Nemanjića i fresaka pod zaštitom UNESKO-a.",
+          "Srednji vek doneo je ubrzani procvat: u vreme Stefana Nemanje i njegovih naslednika kultura se razvijala pod snažnim vizantijskim uticajem, ali veze sa katoličkim Zapadom nikada nisu prekinute. „Miroslavljevo jevanđelje“ iz 12. veka, pisano zlatom na belom pergamentu, uvršteno je u UNESKO registar „Pamćenje sveta“; u 14. veku ovde je postojala prva ženska stručna škola u Evropi, a dela monahinje Jefimije smatraju se biserima srednjovekovne književnosti.",
+          "Okosnicu srpske kulture čini živo etničko nasleđe. Gost je ovde svetinja: dočekuje se hlebom i solju, rakijom, kafom i bogatom trpezom, a izreka „Gost u kuću, Bog u kuću“ odražava drevno verovanje da se u putniku može kriti božanstvo ili predak. Otvorena vrata, uzajamna podrška i radost druženja vrednosti su koje posetilac prvo primeti.",
+          "Srce nematerijalnog nasleđa čine krsna slava, Božić i Uskrs, u kojima se pravoslavni obredi spajaju sa staroslovenskim verovanjima. Slava, upisana na UNESKO listu, okuplja porodicu i goste oko slavskog kolača, žita i sveće; za Božić se pali badnjak i lomi česnica, a za Uskrs se čuva prvo crveno jaje — čuvarkuća. U južnoj Srbiji slava se naziva „služba“, a uz nju idu i manja „preslava“ i seoska „zavetina“.",
+          "Savremeno doba, globalizacija i zapadna pop-kultura vidljivo su promenili forme tradicije: praznici su komercijalizovani, proslave su se preselile iz doma u restorane, a čestitke u mejl i aplikacije. Ipak, emotivno jezgro — porodica, solidarnost i pamćenje korena — ostaje temelj identiteta. Milica Todorović Ilić je diplomirani psiholog sa akademskim interesovanjem za ljudsko ponašanje, tradicionalne vrednosti i teološku psihologiju; istražuje kako su se paganski obredi i rano hrišćanstvo preplitali u živu kulturu."
+        ],
+        "learnLabel": "O čemu ćemo govoriti",
+        "learn": [
+          "Istorijski koreni i kulturno nasleđe: od praistorijskih civilizacija i rimskih tragova do vizantijske umetnosti i srednjovekovnih manastira",
+          "Umetnost srpskog gostoprimstva: zašto je gost svetinja, šta znače hleb i so i koja nepisana pravila važe za stolom",
+          "Krsna slava: poreklo, obredi i četiri glavna simbola jedinstvenog praznika na UNESKO listi",
+          "Božić i Uskrs: kako se pravoslavni obredi prepliću sa staroslovenskim verovanjima — od badnjaka i česnice do čuvarkuće",
+          "Regionalni običaji južne Srbije: služba, preslava, zavetina i litije",
+          "Tradicija u savremenom svetu: kako globalizacija, urbanizacija i digitalizacija menjaju praznike i vrednosti"
+        ],
+        "ctaLabel": "Dođite",
+        "ctaText": "Ulaz je slobodan, a po želji — donacije Pričaču. Nas tradicionalno prima inkluzivni kafić „Zvuci srca“, u kome rade mladi sa smetnjama u razvoju: kafu ili čaj možete naručiti uz dobrovoljni prilog.",
+        "ctaButton": "Podseti me na Telegramu"
+      }
+    }
+  }
+}

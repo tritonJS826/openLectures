@@ -2,11 +2,22 @@
   "slug": "20261206-mountain-school",
   "city": "nis",
   "type": "lecture",
-  "status": "upcoming",
+  "status": "past",
   "date": "2026-12-06",
   "time": "18:00",
   "image": "cover.avif",
   "media": [],
+  "links": [
+    {
+      "url": "https://youtu.be/cghNLBoPrgg",
+      "kind": "video",
+      "label": {
+        "ru": "Видеозапись лекции",
+        "en": "Lecture recording",
+        "sr": "Snimak predavanja"
+      }
+    }
+  ],
   "translations": {
     "ru": {
       "meta": {
@@ -15,7 +26,7 @@
       },
       "lecture": {
         "back": "← Все лекции",
-        "status": "Предстоящая лекция",
+        "status": "Прошедшая лекция",
         "title": "Школа гор: навыки, снаряжение, безопасность",
         "summary": "Вечер-презентация программы по жизненным навыкам, основам горного туризма и выживанию в природе. Роман Алдушин расскажет, как подготовиться к походу, выбрать маршрут, ориентироваться на местности и уверенно чувствовать себя в горах, а также как устроены сами занятия. Приглашаем новых участников.",
         "whenLabel": "Когда",
@@ -43,9 +54,10 @@
           "Костёр, лагерь, поиск и очистка воды, строительство временных укрытий",
           "Первая помощь и грамотные действия в чрезвычайных ситуациях"
         ],
-        "ctaLabel": "Приходите",
-        "ctaText": "Вход свободный, по желанию — донаты Рассказчику. Нас традиционно принимает инклюзивное кафе «Звуки сердца», где работают молодые люди с особенностями развития: кофе или чай можно заказать за добровольное пожертвование.",
-        "ctaButton": "Напомнить в Telegram"
+        "materialsLabel": "Материалы",
+        "materialsText": "Видеозапись лекции и обложка — в окне материалов. Файлы также лежат в репозитории проекта на GitHub.",
+        "materialsButton": "Смотреть материалы",
+        "materialsUrl": "https://github.com/tritonJS826/openLectures/tree/main/public/lectures/nis/20261206-mountain-school"
       }
     },
     "en": {
@@ -55,7 +67,7 @@
       },
       "lecture": {
         "back": "← All lectures",
-        "status": "Upcoming talk",
+        "status": "Past talk",
         "title": "Mountain school: skills, gear, safety",
         "summary": "An evening introducing a programme on life skills, the basics of mountain travel and survival in the wild. Roman Aldushin will explain how to prepare for a hike, choose a route, find your way in the terrain and feel confident in the mountains — and how the sessions themselves work. New participants are welcome.",
         "whenLabel": "When",
@@ -83,9 +95,10 @@
           "Fire, camp, finding and purifying water, building temporary shelters",
           "First aid and the right actions in an emergency"
         ],
-        "ctaLabel": "Come along",
-        "ctaText": "Free entry, with donations for the Storyteller if you wish. We are hosted, as always, by the inclusive Zvuci srca café, where young people with developmental disabilities work: coffee or tea comes for a voluntary donation.",
-        "ctaButton": "Remind me on Telegram"
+        "materialsLabel": "Materials",
+        "materialsText": "The lecture recording and cover are in the materials window. The files also live in the project repository on GitHub.",
+        "materialsButton": "View the materials",
+        "materialsUrl": "https://github.com/tritonJS826/openLectures/tree/main/public/lectures/nis/20261206-mountain-school"
       }
     },
     "sr": {
@@ -95,7 +108,7 @@
       },
       "lecture": {
         "back": "← Sva predavanja",
-        "status": "Predstojeće predavanje",
+        "status": "Prošlo predavanje",
         "title": "Škola planina: veštine, oprema, bezbednost",
         "summary": "Veče predstavljanja programa o životnim veštinama, osnovama planinarenja i preživljavanju u prirodi. Roman Aldušin će objasniti kako se pripremiti za pohod, izabrati maršrutu, snalaziti se u prostoru i osećati sigurno u planinama — kao i kako funkcionišu sami časovi. Pozivamo nove polaznike.",
         "whenLabel": "Kada",
@@ -123,9 +136,10 @@
           "Vatra, kamp, pronalaženje i prečišćavanje vode, gradnja privremenih skloništa",
           "Prva pomoć i pravilno postupanje u vanrednim situacijama"
         ],
-        "ctaLabel": "Dođite",
-        "ctaText": "Ulaz je slobodan, a po želji — donacije Pričaču. Nas tradicionalno prima inkluzivni kafić „Zvuci srca“, u kome rade mladi sa smetnjama u razvoju: kafu ili čaj možete naručiti uz dobrovoljni prilog.",
-        "ctaButton": "Podseti me na Telegramu"
+        "materialsLabel": "Materijali",
+        "materialsText": "Snimak predavanja i naslovnica nalaze se u prozoru materijala. Fajlovi se takođe nalaze u repozitorijumu projekta na GitHubu.",
+        "materialsButton": "Pogledaj materijale",
+        "materialsUrl": "https://github.com/tritonJS826/openLectures/tree/main/public/lectures/nis/20261206-mountain-school"
       }
     }
   }

@@ -2,7 +2,17 @@
   "slug": "20261213-cleaning",
   "city": "nis",
   "repoUrl": "https://github.com/tritonJS826/openLectures/tree/main/public/lectures/nis/20261213-cleaning",
-  "links": [],
+  "links": [
+    {
+      "url": "https://youtu.be/lGwDYrogbKM",
+      "kind": "video",
+      "label": {
+        "ru": "Видеозапись лекции",
+        "en": "Lecture recording",
+        "sr": "Snimak predavanja"
+      }
+    }
+  ],
   "groups": [
     {
       "id": "images",

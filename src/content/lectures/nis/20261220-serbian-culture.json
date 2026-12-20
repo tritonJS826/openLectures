@@ -2,11 +2,22 @@
   "slug": "20261220-serbian-culture",
   "city": "nis",
   "type": "lecture",
-  "status": "upcoming",
+  "status": "past",
   "date": "2026-12-20",
   "time": "18:00",
   "image": "cover.avif",
   "media": [],
+  "links": [
+    {
+      "url": "https://youtu.be/XGeObZ8frXo",
+      "kind": "video",
+      "label": {
+        "ru": "Видеозапись лекции",
+        "en": "Lecture recording",
+        "sr": "Snimak predavanja"
+      }
+    }
+  ],
   "translations": {
     "ru": {
       "meta": {
@@ -15,7 +26,7 @@
       },
       "lecture": {
         "back": "← Все лекции",
-        "status": "Предстоящая лекция",
+        "status": "Прошедшая лекция",
         "title": "Сербская культура, традиции и обычаи: от древних корней до современности",
         "summary": "Сербская культура веками складывалась на перекрёстке балканских путей, соединяя славянские корни, византийское наследие и европейские влияния. Милица Тодорович Илич расскажет, как гостеприимство, слава, Рождество и Пасха сохраняли идентичность народа — и как традиции живут и меняются сегодня.",
         "whenLabel": "Когда",
@@ -42,9 +53,10 @@
           "Региональные обычаи южной Сербии: служба, преслава, заветина и литии",
           "Традиция в современном мире: как глобализация, урбанизация и цифровизация меняют праздники и ценности"
         ],
-        "ctaLabel": "Приходите",
-        "ctaText": "Вход свободный, по желанию — донаты Рассказчику. Нас традиционно принимает инклюзивное кафе «Звуки сердца», где работают молодые люди с особенностями развития: кофе или чай можно заказать за добровольное пожертвование.",
-        "ctaButton": "Напомнить в Telegram"
+        "materialsLabel": "Материалы",
+        "materialsText": "Презентация, видеозапись лекции и обложка — в окне материалов. Файлы также лежат в репозитории проекта на GitHub.",
+        "materialsButton": "Смотреть материалы",
+        "materialsUrl": "https://github.com/tritonJS826/openLectures/tree/main/public/lectures/nis/20261220-serbian-culture"
       }
     },
     "en": {
@@ -54,7 +66,7 @@
       },
       "lecture": {
         "back": "← All lectures",
-        "status": "Upcoming talk",
+        "status": "Past talk",
         "title": "Serbian Culture, Tradition and Customs: From Ancient Roots to the Modern Era",
         "summary": "Serbian culture has been shaped for centuries at the crossroads of Balkan routes, blending Slavic roots, Byzantine heritage and European influences. Milica Todorović Ilić explores how hospitality, Slava, Christmas and Easter guarded the people's identity — and how tradition lives and changes today.",
         "whenLabel": "When",
@@ -81,9 +93,10 @@
           "Regional customs of southern Serbia: služba, preslava, zavetina and litije",
           "Tradition in the modern world: how globalisation, urbanisation and digitalisation are reshaping holidays and values"
         ],
-        "ctaLabel": "Come along",
-        "ctaText": "Free entry, with donations for the Storyteller if you wish. We are hosted, as always, by the inclusive Zvuci srca café, where young people with developmental disabilities work: coffee or tea comes for a voluntary donation.",
-        "ctaButton": "Remind me on Telegram"
+        "materialsLabel": "Materials",
+        "materialsText": "The presentation, lecture recording and cover are in the materials window. The files also live in the project repository on GitHub.",
+        "materialsButton": "View the materials",
+        "materialsUrl": "https://github.com/tritonJS826/openLectures/tree/main/public/lectures/nis/20261220-serbian-culture"
       }
     },
     "sr": {
@@ -93,7 +106,7 @@
       },
       "lecture": {
         "back": "← Sva predavanja",
-        "status": "Predstojeće predavanje",
+        "status": "Prošlo predavanje",
         "title": "Srpska kultura, tradicija i običaji: od drevnih korena do savremenog doba",
         "summary": "Srpska kultura se vekovima oblikovala na raskrsnici balkanskih puteva, spajajući slovenske korene, vizantijsko nasleđe i evropske uticaje. Milica Todorović Ilić govori o tome kako su gostoprimstvo, slava, Božić i Uskrs čuvali identitet naroda — i kako tradicija danas živi i menja se.",
         "whenLabel": "Kada",
@@ -120,9 +133,10 @@
           "Regionalni običaji južne Srbije: služba, preslava, zavetina i litije",
           "Tradicija u savremenom svetu: kako globalizacija, urbanizacija i digitalizacija menjaju praznike i vrednosti"
         ],
-        "ctaLabel": "Dođite",
-        "ctaText": "Ulaz je slobodan, a po želji — donacije Pričaču. Nas tradicionalno prima inkluzivni kafić „Zvuci srca“, u kome rade mladi sa smetnjama u razvoju: kafu ili čaj možete naručiti uz dobrovoljni prilog.",
-        "ctaButton": "Podseti me na Telegramu"
+        "materialsLabel": "Materijali",
+        "materialsText": "Prezentacija, snimak predavanja i naslovnica nalaze se u prozoru materijala. Fajlovi se takođe nalaze u repozitorijumu projekta na GitHubu.",
+        "materialsButton": "Pogledaj materijale",
+        "materialsUrl": "https://github.com/tritonJS826/openLectures/tree/main/public/lectures/nis/20261220-serbian-culture"
       }
     }
   }

@@ -2,7 +2,17 @@
   "slug": "20261220-serbian-culture",
   "city": "nis",
   "repoUrl": "https://github.com/tritonJS826/openLectures/tree/main/public/lectures/nis/20261220-serbian-culture",
-  "links": [],
+  "links": [
+    {
+      "url": "https://youtu.be/XGeObZ8frXo",
+      "kind": "video",
+      "label": {
+        "ru": "Видеозапись лекции",
+        "en": "Lecture recording",
+        "sr": "Snimak predavanja"
+      }
+    }
+  ],
   "groups": [
     {
       "id": "images",
@@ -13,6 +23,18 @@
           "kind": "image",
           "path": "lectures/nis/20261220-serbian-culture/images/cover.avif",
           "url": "https://github.com/tritonJS826/openLectures/blob/main/public/lectures/nis/20261220-serbian-culture/images/cover.avif"
+        }
+      ]
+    },
+    {
+      "id": "materials",
+      "files": [
+        {
+          "name": "srpska kiltura i obicaji.odp",
+          "size": 12391400,
+          "kind": "doc",
+          "path": "lectures/nis/20261220-serbian-culture/materials/srpska kiltura i obicaji.odp",
+          "url": "https://github.com/tritonJS826/openLectures/blob/main/public/lectures/nis/20261220-serbian-culture/materials/srpska%20kiltura%20i%20obicaji.odp"
         }
       ]
     }

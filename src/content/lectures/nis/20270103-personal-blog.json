@@ -1,0 +1,129 @@
+{
+  "slug": "20270103-personal-blog",
+  "city": "nis",
+  "type": "lecture",
+  "status": "upcoming",
+  "date": "2027-01-03",
+  "time": "18:00",
+  "image": "cover.avif",
+  "media": [],
+  "translations": {
+    "ru": {
+      "meta": {
+        "title": "Основы ведения личного блога · Нишский Лекторий",
+        "description": "Анастасия Астерова: зачем вести блог, о чём писать, как найти баланс между искренностью и историей, справиться с выгоранием и негативом и превратить блог в медиапродукт. 3 января 2027, 18:00, кафе «Звуки сердца», Niš."
+      },
+      "lecture": {
+        "back": "← Все лекции",
+        "status": "Предстоящая лекция",
+        "title": "Основы ведения личного блога",
+        "summary": "Анастасия Астерова ведёт блоги уже 15 лет. На лекции она разберёт, какие бывают блоги, зачем их вести и чего это стоит, как выстроить персону автора и превратить личный блог в медиапродукт — с помощью сторителлинга, продвижения и работы с аудиторией.",
+        "whenLabel": "Когда",
+        "when": "3 января 2027, воскресенье, 18:00",
+        "placeLabel": "Где",
+        "place": "кафе «Звуки сердца», Branka Krsmanovića 17, Niš",
+        "speakerLabel": "Лектор",
+        "speaker": "Анастасия Астерова — трансмедиа-продюсер, автор трёх любовных романов",
+        "imageAlt": "Плоская иллюстрация рабочего стола в тёплых бежевых тонах: ноутбук с открытой страницей блога, блокнот с ручкой, чашка чая, растение и облачка комментариев",
+        "aboutLabel": "О лекции",
+        "about": [
+          "Приглашаем на лекцию о личных блогах — от первого импульса «зачем мне это?» до осознанного медиапродукта.",
+          "Анастасия Астерова ведёт блоги 15 лет. Сейчас пишет личный терапевтический блог с элементами писательства. По образованию она трансмедиа-продюсер (Высшая школа экономики, медиапродюсирование и медиапроизводство), больше 15 лет работает в разработке игр: 7 лет была комьюнити-менеджером, сейчас менеджер по монетизации. Автор трёх любовных романов, потому что могла.",
+          "На лекции разберём, какие вообще бывают блоги, зачем вам их вести и как соотносятся трудозатраты и выгода, где подстерегают выгорание и отчаяние. Поговорим о персоне автора: как найти баланс между искренностью и историей, как позаботиться о безопасности и нужно ли использовать псевдоним.",
+          "Посмотрим на блог как на медиапродукт: какие приёмы сторителлинга работают, как продвигать свой блог и выстраивать отношения с аудиторией. Отдельная тема — работа с негативом и модерация.",
+          "А в финале — практические шаги, с которых можно начать вести свой блог уже завтра."
+        ],
+        "learnLabel": "О чём поговорим",
+        "learn": [
+          "Какие вообще бывают блоги?",
+          "Зачем вам вести блог? Трудозатраты и выгоды. Выгорание и отчаяние.",
+          "Персона автора блога: баланс между искренностью и историей. Безопасность и псевдонимы.",
+          "Блог как медиапродукт: приёмы сторителлинга и продвижение.",
+          "Работа с аудиторией, работа с негативом, модерация.",
+          "Практические шаги в создании своего блога."
+        ],
+        "ctaLabel": "Приходите",
+        "ctaText": "Вход свободный, по желанию — донаты Рассказчику. Нас традиционно принимает инклюзивное кафе «Звуки сердца», где работают молодые люди с особенностями развития: кофе или чай можно заказать за добровольное пожертвование.",
+        "ctaButton": "Напомнить в Telegram"
+      }
+    },
+    "en": {
+      "meta": {
+        "title": "Personal Blogging Basics · Niš Lectorium",
+        "description": "Anastasia Asterova: why keep a blog, what to write about, how to balance sincerity and storytelling, handle burnout and negativity, and turn a blog into a media product. January 3, 2027, 18:00, Zvuci srca café, Niš."
+      },
+      "lecture": {
+        "back": "← All lectures",
+        "status": "Upcoming talk",
+        "title": "Personal Blogging Basics",
+        "summary": "Anastasia Asterova has been blogging for 15 years. She will explore what kinds of blogs exist, why to keep one and what it costs, how to build the author's persona and turn a personal blog into a media product through storytelling, promotion and working with an audience.",
+        "whenLabel": "When",
+        "when": "January 3, 2027, Sunday, 18:00",
+        "placeLabel": "Where",
+        "place": "Zvuci srca café, Branka Krsmanovića 17, Niš",
+        "speakerLabel": "Speaker",
+        "speaker": "Anastasia Asterova — transmedia producer, author of three romance novels",
+        "imageAlt": "A flat illustration of a desk in warm beige tones: a laptop showing an open blog page, a notebook with a pen, a cup of tea, a plant and speech bubbles",
+        "aboutLabel": "About the talk",
+        "about": [
+          "Join us for a talk about personal blogs — from the first impulse of “why am I doing this?” to a deliberate media product.",
+          "Anastasia Asterova has been blogging for 15 years. Today she writes a personal therapeutic blog with elements of the writing craft. By education she is a transmedia producer (HSE University, media production and media management). She has spent more than 15 years in game development: 7 years as a community manager, now a monetisation manager. Author of three romance novels, because she could.",
+          "We'll look at what kinds of blogs exist, why you might want to keep one and how effort and reward balance out — and where burnout and despair lurk. We'll talk about the author's persona: how to balance sincerity with storytelling, how to stay safe and whether to use a pen name.",
+          "We'll also see the blog as a media product: which storytelling techniques work, how to promote your blog and build a relationship with your audience. A separate topic is dealing with negativity and moderation.",
+          "And finally, practical steps you can take to start your own blog tomorrow."
+        ],
+        "learnLabel": "What we'll talk about",
+        "learn": [
+          "What kinds of blogs are there?",
+          "Why keep a blog? Effort and reward. Burnout and despair.",
+          "The author's persona: balancing sincerity and storytelling. Safety and pen names.",
+          "The blog as a media product: storytelling techniques and promotion.",
+          "Working with your audience, handling negativity, moderation.",
+          "Practical steps to creating your own blog."
+        ],
+        "ctaLabel": "Come along",
+        "ctaText": "Free entry, with donations for the Storyteller if you wish. We are hosted, as always, by the inclusive Zvuci srca café, where young people with developmental disabilities work: coffee or tea comes for a voluntary donation.",
+        "ctaButton": "Remind me on Telegram"
+      }
+    },
+    "sr": {
+      "meta": {
+        "title": "Osnove vođenja ličnog bloga · Niški Lektorij",
+        "description": "Anastasija Asterova: zašto voditi blog, o čemu pisati, kako naći ravnotežu između iskrenosti i priče, nositi se sa sagorevanjem i negativnošću i pretvoriti blog u medijski proizvod. 3. januar 2027, 18:00, kafić „Zvuci srca“, Niš."
+      },
+      "lecture": {
+        "back": "← Sva predavanja",
+        "status": "Predstojeće predavanje",
+        "title": "Osnove vođenja ličnog bloga",
+        "summary": "Anastasija Asterova već 15 godina vodi blogove. Na predavanju će preći preko toga kakvi blogovi postoje, zašto ih voditi i koliko koštaju, kako izgraditi personu autora i pretvoriti lični blog u medijski proizvod — uz pomoć storitelinga, promocije i rada sa publikom.",
+        "whenLabel": "Kada",
+        "when": "3. januar 2027, nedelja, 18:00",
+        "placeLabel": "Gde",
+        "place": "kafić „Zvuci srca“, Branka Krsmanovića 17, Niš",
+        "speakerLabel": "Predavač",
+        "speaker": "Anastasija Asterova — transmedijska producentkinja, autorka tri ljubavna romana",
+        "imageAlt": "Ravna ilustracija radnog stola u toplim bež tonovima: laptop sa otvorenom stranicom bloga, blok sa olovkom, šolja čaja, biljka i oblačići komentara",
+        "aboutLabel": "O predavanju",
+        "about": [
+          "Pozivamo vas na predavanje o ličnim blogovima — od prvog impulsa „zašto mi je ovo potrebno?“ do osmišljenog medijskog proizvoda.",
+          "Anastasija Asterova vodi blogove 15 godina. Danas piše lični terapijski blog sa elementima književnog stvaralaštva. Po obrazovanju je transmedijska producentkinja (Visoka škola ekonomije, medijsko produciranje i produkcija), više od 15 godina radi u razvoju igara: 7 godina je bila menadžerka zajednice, a sada je menadžerka monetizacije. Autorka tri ljubavna romana, jer je mogla.",
+          "Na predavanju ćemo razmotriti kakvi sve blogovi postoje, zašto biste ga vodili i kako se odnose uloženi trud i korist, gde vrebaju sagorevanje i očaj. Govorićemo o personi autora: kako naći ravnotežu između iskrenosti i priče, kako se pobrinuti za bezbednost i da li koristiti pseudonim.",
+          "Pogledaćemo i blog kao medijski proizvod: koje storiteling tehnike rade, kako promovisati blog i graditi odnos sa publikom. Posebna tema je rad sa negativnošću i moderacija.",
+          "A na kraju — praktični koraci sa kojima možete početi da vodite svoj blog već sutra."
+        ],
+        "learnLabel": "O čemu ćemo govoriti",
+        "learn": [
+          "Kakvi sve blogovi postoje?",
+          "Zašto voditi blog? Uložen trud i korist. Sagorevanje i očaj.",
+          "Persona autora bloga: ravnoteža između iskrenosti i priče. Bezbednost i pseudonimi.",
+          "Blog kao medijski proizvod: tehnike storitelinga i promocija.",
+          "Rad sa publikom, rad sa negativnošću, moderacija.",
+          "Praktični koraci u stvaranju sopstvenog bloga."
+        ],
+        "ctaLabel": "Dođite",
+        "ctaText": "Ulaz je slobodan, a po želji — donacije Pričaču. Nas tradicionalno prima inkluzivni kafić „Zvuci srca“, u kome rade mladi sa smetnjama u razvoju: kafu ili čaj možete naručiti uz dobrovoljni prilog.",
+        "ctaButton": "Podseti me na Telegramu"
+      }
+    }
+  }
+}
